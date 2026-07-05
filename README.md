@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-green)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-这个项目的用途很单一：从 TRON java-tron 节点数据库快照里的 `database/account` 状态库，导出一个本地精确地址本：
+这个项目的用途：从 TRON java-tron 节点数据库快照里的 `database/account` 状态库，导出一个本地精确地址本（这个地址本中包含了目前链上所有的地址）：
 
 ```text
 tron_accounts.raw20.bin
