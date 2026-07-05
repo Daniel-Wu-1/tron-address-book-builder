@@ -30,23 +30,6 @@ tron_accounts.txt
 - 可选构建 Bloom 过滤器，用于大量候选地址的快速预筛选。
 - 提供 Windows PowerShell 脚本，适合在全新 Windows 电脑上一步步操作。
 
-## GitHub 发布版说明
-
-GitHub 仓库只应该包含源码、脚本和文档，不应该上传这些本地生成或大型文件：
-
-```text
-lib/*.jar
-build/
-exports/*.raw20.bin
-exports/*.txt
-exports/*.bloom
-TRON 快照压缩包
-TRON 快照解压目录
-```
-
-`rocksdbjni.jar` 默认不放进仓库。第一次运行 `run_export.ps1` 时，如果 `lib\rocksdbjni.jar` 不存在，脚本会自动调用 `scripts\prepare_rocksdb.ps1` 下载。
-
-## 快速开始
 
 已经下载并解压好 TRON Lite FullNode RocksDB 快照时，最短流程是：
 
